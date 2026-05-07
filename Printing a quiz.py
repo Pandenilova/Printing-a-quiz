@@ -5,7 +5,7 @@ quiz_questions = [
         "option1": "51",
         "option2": "50",
         "option3": "52",
-        "option4": "53",
+        "option4": "54",
         "answer": "50"
     },
     {
